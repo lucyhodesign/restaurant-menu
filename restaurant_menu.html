@@ -14,6 +14,9 @@
       ul {
         padding: 20px;
       }
+      p {
+        max-width: 50%;
+      }
     </style>
   </head>
 
@@ -23,6 +26,7 @@
         src="https://hoangskitchen.com/wp-content/uploads/2024/07/1-1024x740.png"
         alt="Little Thi Kitchen Atmosphre"
         id="header-img"
+        style="width: 100%; object-fit: cover; border-radius: 0"
       />
       <h1>Welcome to My Restaurant</h1>
       <nav>
@@ -48,6 +52,7 @@
             for its deep, aromatic flavor and comforting warmth. Served with
             lime, chili, and herbs for a customizable taste.
             <br />
+            <br />
             <i>Price: 140.000 VND</i>
           </p>
         </article>
@@ -66,6 +71,7 @@
             carrots, cucumber, fresh cilantro, and house sauce. This classic
             street food delivers a perfect balance of savory, tangy, and fresh
             flavors. A must-try for a quick and satisfying bite
+            <br />
             <br />
             <i>Price: 50.000 VND</i>
           </p>
@@ -86,6 +92,7 @@
             pork slices, and thick noodles, this dish offers a stronger and more
             complex flavor than Pho. Ideal for those who love a bit of heat.
             <br />
+            <br />
             <i>Price: 95.000 VND</i>
           </p>
         </article>
@@ -105,6 +112,7 @@
               id="pho-quantity"
               name="pho-quantity"
               min="0"
+              value="0"
             />
           </div>
           <br />
@@ -118,6 +126,7 @@
               id="banh-mi-thit-nuong-quantity"
               name="banh-mi-thit-nuong-quantity"
               min="0"
+              value="0"
             />
           </div>
           <br />
@@ -131,6 +140,7 @@
               id="bun-bo-hue-quantity"
               name="bun-bo-hue-quantity"
               min="0"
+              value="0"
             />
           </div>
           <br />
@@ -173,7 +183,10 @@
               name="extra-herb"
               value="extra-herb"
             />
-            <label for="extra-herb">Extra Herbs - 10.000 VND</label>
+            <label for="extra-herb">
+              Extra Herbs -
+              <i>10.000 VND</i>
+            </label>
           </div>
           <div>
             <input
@@ -182,7 +195,10 @@
               name="extra-noodles"
               value="extra-noodles"
             />
-            <label for="extra-noodles">Extra Noodles - 12.000 VND</label>
+            <label for="extra-noodles">
+              Extra Noodles -
+              <i>12.000 VND</i>
+            </label>
           </div>
           <div>
             <input
@@ -191,11 +207,17 @@
               name="beef-brisket"
               value="beef-brisket"
             />
-            <label for="beef-brisket">Beef Brisket - 25.000 VND</label>
+            <label for="beef-brisket">
+              Beef Brisket -
+              <i>25.000 VND</i>
+            </label>
           </div>
           <div>
             <input type="checkbox" id="pate" name="pate" value="pate" />
-            <label for="pate">Extra Pate - 10.000 VND</label>
+            <label for="pate">
+              Extra Pate -
+              <i>10.000 VND</i>
+            </label>
           </div>
           <div>
             <input
@@ -204,7 +226,10 @@
               name="beef-shank"
               value="beef-shank"
             />
-            <label for="beef-shank">Extra Beef Shank - 20.000 VND</label>
+            <label for="beef-shank">
+              Extra Beef Shank -
+              <i>20.000 VND</i>
+            </label>
           </div>
           <br />
           <textarea
